@@ -6,62 +6,26 @@ X-WR-CALNAME:Faits du jour
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:20261218-0@calendrier-perso
-DTSTAMP:20270101T114222Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:📅 1949 · Frédéric Lopez (raseteur)
-DESCRIPTION:Il y a 77 ans : Frédéric Lopez\, raseteur français.\n\nhttps
- ://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Lopez_(raseteur)\nThème : Th
- ème 02\n👍 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/ne
- w?title=vote%7Cup%7CTh%C3%A8me%2002%7C20261218-0%40calendrier-perso\n👎 
- https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7
- Cdown%7CTh%C3%A8me%2002%7C20261218-0%40calendrier-perso
-TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Lopez_(raseteur)
-END:VEVENT
-BEGIN:VEVENT
-UID:20261218-1@calendrier-perso
-DTSTAMP:20270101T114222Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:💡 Lesbiennes\, gays\, bisexuels et transgenres
-DESCRIPTION:Les minorités sexuelles et de genre\, connues sous le sigle LG
- BT ou d'autres variantes\, correspondent aux personnes notamment lesbienne
- s\, gays\, bisexuelles\, trans\, queer\, intersexes et asexuelles\, c'est-
- à-dire celles qui ne sont ni hétérosexuelles\, ni cisgenres ni dyadique
- s. Ces minorités sont statistiquement surexposées au harcèlement/cyberh
- arcèlement\, aux violences et aux discriminations\, ainsi qu’à des in
- égalités d’accès aux droits et à la santé.\n\nhttps://fr.wikipedia.
- org/wiki/Lesbiennes%2C_gays%2C_bisexuels_et_transgenres\nThème : Thème 1
- 7\n👍 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?titl
- e=vote%7Cup%7CTh%C3%A8me%2017%7C20261218-1%40calendrier-perso\n👎 https:
- //github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cdown%
- 7CTh%C3%A8me%2017%7C20261218-1%40calendrier-perso
-TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Lesbiennes%2C_gays%2C_bisexuels_et_transg
- enres
-END:VEVENT
-BEGIN:VEVENT
 UID:20261219-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:💡 Coiffure
-DESCRIPTION:La coiffure est l'art d'arranger les cheveux\, éventuellement 
- de modifier leur aspect extérieur. Une part importante des techniques cos
- métiques consiste à redonner un ordre à la chevelure : la profusion ca
- pillaire a vite tendance au désordre.\n\nhttps://fr.wikipedia.org/wiki/Co
- iffure\nThème : Thème 05\n👍 https://github.com/cnbpf295f8-dev/calendr
- ier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2005%7C20261219-0%40cale
- ndrier-perso\n👎 https://github.com/cnbpf295f8-dev/calendrier-perso/issu
- es/new?title=vote%7Cdown%7CTh%C3%A8me%2005%7C20261219-0%40calendrier-perso
+SUMMARY:💡 Sheitel
+DESCRIPTION:Un Sheitel est une perruque ou un postiche porté par certaines
+  femmes mariées juives orthodoxes afin de se conformer aux exigences de l
+ a loi juive de couvrir leurs cheveux. Certains groupes hassidiques encoura
+ gent les sheitels\, tandis que d'autres les évitent.\n\nhttps://fr.wikipe
+ dia.org/wiki/Sheitel\nThème : Thème 05\n👍 https://github.com/cnbpf295
+ f8-dev/calendrier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2005%7C202
+ 61219-0%40calendrier-perso\n👎 https://github.com/cnbpf295f8-dev/calendr
+ ier-perso/issues/new?title=vote%7Cdown%7CTh%C3%A8me%2005%7C20261219-0%40ca
+ lendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Coiffure
+URL:https://fr.wikipedia.org/wiki/Sheitel
 END:VEVENT
 BEGIN:VEVENT
 UID:20261219-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:📅 1582 · France
@@ -78,7 +42,7 @@ URL:https://fr.wikipedia.org/wiki/France
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:💡 Littérature lesbienne noire des États-Unis
@@ -97,77 +61,75 @@ URL:https://fr.wikipedia.org/wiki/Litt%C3%A9rature_lesbienne_noire_des_%C3%
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:💡 Garantie individuelle du pouvoir d'achat
-DESCRIPTION:La garantie individuelle du pouvoir d'achat (GIPA) est\, dans l
- 'administration française\, une indemnité dont peut bénéficier un agen
- t public\, si l'évolution de son traitement brut est inférieure\, sur qu
- atre ans\, à celle d…\n\nhttps://fr.wikipedia.org/wiki/Garantie_individ
- uelle_du_pouvoir_d'achat\nThème : Surprise 02\n👍 https://github.com/cn
- bpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cup%7CSurprise%2002%7
- C20261220-1%40calendrier-perso\n👎 https://github.com/cnbpf295f8-dev/cal
- endrier-perso/issues/new?title=vote%7Cdown%7CSurprise%2002%7C20261220-1%40
- calendrier-perso
+SUMMARY:💡 Gouvernement Lecornu II
+DESCRIPTION:Le gouvernement Lecornu II est le quarante-huitième gouverneme
+ nt de la Ve République française et le neuvième sous la présidence d'
+ Emmanuel Macron.\n\nhttps://fr.wikipedia.org/wiki/Gouvernement_Lecornu_II\
+ nThème : Surprise 02\n👍 https://github.com/cnbpf295f8-dev/calendrier-p
+ erso/issues/new?title=vote%7Cup%7CSurprise%2002%7C20261220-1%40calendrier-
+ perso\n👎 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?
+ title=vote%7Cdown%7CSurprise%2002%7C20261220-1%40calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Garantie_individuelle_du_pouvoir_d'achat
+URL:https://fr.wikipedia.org/wiki/Gouvernement_Lecornu_II
 END:VEVENT
 BEGIN:VEVENT
 UID:20261221-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-SUMMARY:💡 Afrique francophone
-DESCRIPTION:L'Afrique francophone désigne tous les États d'Afrique ayant 
- la langue française en partage.\n\nhttps://fr.wikipedia.org/wiki/Afrique_
- francophone\nThème : Thème 02\n👍 https://github.com/cnbpf295f8-dev/ca
- lendrier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2002%7C20261221-0%4
- 0calendrier-perso\n👎 https://github.com/cnbpf295f8-dev/calendrier-perso
- /issues/new?title=vote%7Cdown%7CTh%C3%A8me%2002%7C20261221-0%40calendrier-
- perso
+SUMMARY:📅 2019 · Emanuel Ungaro
+DESCRIPTION:Il y a 7 ans : Emanuel Ungaro\, grand couturier français\, fon
+ dateur de la maison de haute couture qui porte son nom (° 13 février 193
+ 3).\n\nhttps://fr.wikipedia.org/wiki/Emanuel_Ungaro\nThème : Thème 13\n
+ 👍 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=v
+ ote%7Cup%7CTh%C3%A8me%2013%7C20261221-0%40calendrier-perso\n👎 https://g
+ ithub.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cdown%7CT
+ h%C3%A8me%2013%7C20261221-0%40calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Afrique_francophone
+URL:https://fr.wikipedia.org/wiki/Emanuel_Ungaro
 END:VEVENT
 BEGIN:VEVENT
 UID:20261222-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-SUMMARY:💡 Protection sociale
-DESCRIPTION:La protection sociale ou couverture sociale est l'ensemble des 
- mécanismes de prévoyance collective qui permettent aux individus ou aux 
- ménages de faire face financièrement aux conséquences des risques socia
- ux\, c'est-à-dire aux situations pouvant provoquer une baisse des ressour
- ces ou une hausse des dépenses. La protection sociale a donc à la fois d
- es objectifs matériels et des objectifs sociaux.\n\nhttps://fr.wikipedia.
- org/wiki/Protection_sociale\nThème : Surprise 04\n👍 https://github.com
- /cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cup%7CSurprise%200
- 4%7C20261222-0%40calendrier-perso\n👎 https://github.com/cnbpf295f8-dev/
- calendrier-perso/issues/new?title=vote%7Cdown%7CSurprise%2004%7C20261222-0
- %40calendrier-perso
+SUMMARY:💡 Logements sociaux Jonfosse
+DESCRIPTION:Les logements sociaux Jonfosse se situent aux numéros 79-87 de
+  la rue Jonfosse à Liège en Belgique. Ils sont réalisés entre 1935 et 
+ 1936 par La Maison Liégeoise. Elle fait appel à l'architecte belge\, Mel
+ chior Jeurgen (1888-?)\, pour réaliser le bâtiment.\n\nhttps://fr.wikipe
+ dia.org/wiki/Logements_sociaux_Jonfosse\nThème : Surprise 04\n👍 https:
+ //github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cup%7C
+ Surprise%2004%7C20261222-0%40calendrier-perso\n👎 https://github.com/cnb
+ pf295f8-dev/calendrier-perso/issues/new?title=vote%7Cdown%7CSurprise%2004%
+ 7C20261222-0%40calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Protection_sociale
+URL:https://fr.wikipedia.org/wiki/Logements_sociaux_Jonfosse
 END:VEVENT
 BEGIN:VEVENT
 UID:20261223-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-SUMMARY:💡 Simon Porte Jacquemus
-DESCRIPTION:Simon Porte dit Porte Jacquemus\, né le 16 janvier 1990 à Sal
- on-de-Provence\, est un styliste français\, fondateur de la marque Jacque
- mus.\n\nhttps://fr.wikipedia.org/wiki/Simon_Porte_Jacquemus\nThème : Thè
- me 07\n👍 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?
- title=vote%7Cup%7CTh%C3%A8me%2007%7C20261223-0%40calendrier-perso\n👎 ht
- tps://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cd
- own%7CTh%C3%A8me%2007%7C20261223-0%40calendrier-perso
+SUMMARY:💡 Fast fashion
+DESCRIPTION:\nLa fast fashion\, mode éphémère ou mode express\, est un s
+ egment de l'industrie vestimentaire qui se caractérise par le renouvellem
+ ent très rapide des vêtements proposés à la vente\, plusieurs fois par
+  saison\, voire plusieurs fois par mois.\n\nhttps://fr.wikipedia.org/wiki/
+ Fast_fashion\nThème : Thème 07\n👍 https://github.com/cnbpf295f8-dev/c
+ alendrier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2007%7C20261223-0%
+ 40calendrier-perso\n👎 https://github.com/cnbpf295f8-dev/calendrier-pers
+ o/issues/new?title=vote%7Cdown%7CTh%C3%A8me%2007%7C20261223-0%40calendrier
+ -perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Simon_Porte_Jacquemus
+URL:https://fr.wikipedia.org/wiki/Fast_fashion
 END:VEVENT
 BEGIN:VEVENT
 UID:20261223-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:📅 2023 · Massacres de l'État de Plateau
@@ -184,7 +146,7 @@ URL:https://fr.wikipedia.org/wiki/Massacres_de_l'%C3%89tat_de_Plateau
 END:VEVENT
 BEGIN:VEVENT
 UID:20261224-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:📅 1999 · Côte d'Ivoire
@@ -200,7 +162,7 @@ URL:https://fr.wikipedia.org/wiki/C%C3%B4te_d'Ivoire
 END:VEVENT
 BEGIN:VEVENT
 UID:20261226-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:💡 Empreinte génétique
@@ -217,7 +179,7 @@ URL:https://fr.wikipedia.org/wiki/Empreinte_g%C3%A9n%C3%A9tique
 END:VEVENT
 BEGIN:VEVENT
 UID:20261226-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:📅 1947 · Paul Joseph Mukungubila Mutombo
@@ -233,25 +195,24 @@ URL:https://fr.wikipedia.org/wiki/Paul_Joseph_Mukungubila_Mutombo
 END:VEVENT
 BEGIN:VEVENT
 UID:20261227-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:💡 Budget de l'État français en 2026
-DESCRIPTION:Le budget de l'État français en 2026 est promulgué le 19 fé
- vrier 2026. Le financement de la sécurité sociale pour 2026 est promulgu
- é le 30 décembre 2025.\n\nhttps://fr.wikipedia.org/wiki/Budget_de_l'%C3%
- 89tat_fran%C3%A7ais_en_2026\nThème : Thème 08\n👍 https://github.com/c
- nbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%200
- 8%7C20261227-0%40calendrier-perso\n👎 https://github.com/cnbpf295f8-dev/
- calendrier-perso/issues/new?title=vote%7Cdown%7CTh%C3%A8me%2008%7C20261227
- -0%40calendrier-perso
+SUMMARY:💡 Protection sociale
+DESCRIPTION:La protection sociale ou couverture sociale est l'ensemble des 
+ mécanismes de prévoyance collective qui permettent aux individus ou aux 
+ ménages de faire face financièrement aux conséquences des risques socia
+ ux\, c'est-à-di…\n\nhttps://fr.wikipedia.org/wiki/Protection_sociale\nT
+ hème : Thème 08\n👍 https://github.com/cnbpf295f8-dev/calendrier-perso
+ /issues/new?title=vote%7Cup%7CTh%C3%A8me%2008%7C20261227-0%40calendrier-pe
+ rso\n👎 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?ti
+ tle=vote%7Cdown%7CTh%C3%A8me%2008%7C20261227-0%40calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Budget_de_l'%C3%89tat_fran%C3%A7ais_en_20
- 26
+URL:https://fr.wikipedia.org/wiki/Protection_sociale
 END:VEVENT
 BEGIN:VEVENT
 UID:20261227-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:📅 1964 · République du Congo (Léopoldville)
@@ -269,7 +230,7 @@ URL:https://fr.wikipedia.org/wiki/R%C3%A9publique_du_Congo_(L%C3%A9opoldvil
 END:VEVENT
 BEGIN:VEVENT
 UID:20261228-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:💡 Grand prix du maire de Champignac
@@ -286,7 +247,7 @@ URL:https://fr.wikipedia.org/wiki/Grand_prix_du_maire_de_Champignac
 END:VEVENT
 BEGIN:VEVENT
 UID:20261229-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:💡 Afro-Saoudiens
@@ -307,25 +268,22 @@ URL:https://fr.wikipedia.org/wiki/Afro-Saoudiens
 END:VEVENT
 BEGIN:VEVENT
 UID:20261229-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:💡 Alice Adams (artiste)
-DESCRIPTION:Alice Adams est une artiste plasticienne américaine qui a trav
- aillé dans divers domaines tout au long de sa vie. Ses premières réalis
- ations sont des tapisseries et des formes tissées qui sont reconnues dans
-  le mouvement artistique américain sur la fibre.\n\nhttps://fr.wikipedia.
- org/wiki/Alice_Adams_(artiste)\nThème : Thème 10\n👍 https://github.co
- m/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%
- 2010%7C20261229-1%40calendrier-perso\n👎 https://github.com/cnbpf295f8-d
- ev/calendrier-perso/issues/new?title=vote%7Cdown%7CTh%C3%A8me%2010%7C20261
- 229-1%40calendrier-perso
+SUMMARY:💡 Nadia Naveau
+DESCRIPTION:Nadia Naveau est une artiste plasticienne belge\, spécialisée
+  en art figuratif.\n\nhttps://fr.wikipedia.org/wiki/Nadia_Naveau\nThème :
+  Thème 10\n👍 https://github.com/cnbpf295f8-dev/calendrier-perso/issues
+ /new?title=vote%7Cup%7CTh%C3%A8me%2010%7C20261229-1%40calendrier-perso\n
+ 👎 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=v
+ ote%7Cdown%7CTh%C3%A8me%2010%7C20261229-1%40calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Alice_Adams_(artiste)
+URL:https://fr.wikipedia.org/wiki/Nadia_Naveau
 END:VEVENT
 BEGIN:VEVENT
 UID:20261230-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:📅 1986 · Caity Lotz
@@ -340,7 +298,7 @@ URL:https://fr.wikipedia.org/wiki/Caity_Lotz
 END:VEVENT
 BEGIN:VEVENT
 UID:20261230-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:📅 1896 · José Rizal
@@ -355,22 +313,26 @@ URL:https://fr.wikipedia.org/wiki/Jos%C3%A9_Rizal
 END:VEVENT
 BEGIN:VEVENT
 UID:20261230-2@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:💡 2008 au cinéma
-DESCRIPTION:Cet article présente les faits marquants de l'année 2008 au c
- inéma.\n\nhttps://fr.wikipedia.org/wiki/2008_au_cin%C3%A9ma\nThème : Th
- ème 12\n👍 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/ne
- w?title=vote%7Cup%7CTh%C3%A8me%2012%7C20261230-2%40calendrier-perso\n👎 
- https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7
- Cdown%7CTh%C3%A8me%2012%7C20261230-2%40calendrier-perso
+SUMMARY:💡 César du cinéma
+DESCRIPTION:Les César du cinéma sont des récompenses cinématographiques
+  créées en 1976 et remises annuellement à Paris par l'Académie des art
+ s et techniques du cinéma — ou Académie des César\, décernées à d
+ es professionnels du 7e art\, dans diverses catégories\, pour honorer les
+  meilleures productions françaises.\n\nhttps://fr.wikipedia.org/wiki/C%C3
+ %A9sar_du_cin%C3%A9ma\nThème : Thème 12\n👍 https://github.com/cnbpf29
+ 5f8-dev/calendrier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2012%7C20
+ 261230-2%40calendrier-perso\n👎 https://github.com/cnbpf295f8-dev/calend
+ rier-perso/issues/new?title=vote%7Cdown%7CTh%C3%A8me%2012%7C20261230-2%40c
+ alendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/2008_au_cin%C3%A9ma
+URL:https://fr.wikipedia.org/wiki/C%C3%A9sar_du_cin%C3%A9ma
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:📅 1225 · Trần Thái Tông
@@ -386,22 +348,24 @@ URL:https://fr.wikipedia.org/wiki/Tr%E1%BA%A7n_Th%C3%A1i_T%C3%B4ng
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:💡 Emily Young (sculptrice)
-DESCRIPTION: Emily Young  est une sculptrice anglaise née en 1951 à Londr
- es.\n\nhttps://fr.wikipedia.org/wiki/Emily_Young_(sculptrice)\nThème : Th
- ème 10\n👍 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/ne
- w?title=vote%7Cup%7CTh%C3%A8me%2010%7C20261231-1%40calendrier-perso\n👎 
- https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7
- Cdown%7CTh%C3%A8me%2010%7C20261231-1%40calendrier-perso
+SUMMARY:💡 Lucy Liu
+DESCRIPTION:Lucy Liu\, parfois créditée Lucy Alexis Liu\, est une actrice
+ \, productrice\, réalisatrice\, peintre et sculptrice américaine\, née 
+ le 2 décembre 1968 à Jackson Heights.\n\nhttps://fr.wikipedia.org/wiki/L
+ ucy_Liu\nThème : Thème 10\n👍 https://github.com/cnbpf295f8-dev/calend
+ rier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2010%7C20261231-1%40cal
+ endrier-perso\n👎 https://github.com/cnbpf295f8-dev/calendrier-perso/iss
+ ues/new?title=vote%7Cdown%7CTh%C3%A8me%2010%7C20261231-1%40calendrier-pers
+ o
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Emily_Young_(sculptrice)
+URL:https://fr.wikipedia.org/wiki/Lucy_Liu
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:📅 2000 · María de las Mercedes de Borbón y Orleans
@@ -419,7 +383,7 @@ URL:https://fr.wikipedia.org/wiki/Mar%C3%ADa_de_las_Mercedes_de_Borb%C3%B3n
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:📅 1492 · Espagne
@@ -435,7 +399,7 @@ URL:https://fr.wikipedia.org/wiki/Espagne
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:💡 Denzel Washington
@@ -451,7 +415,7 @@ URL:https://fr.wikipedia.org/wiki/Denzel_Washington
 END:VEVENT
 BEGIN:VEVENT
 UID:20270104-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:💡 Régions du Sénégal
@@ -469,7 +433,7 @@ URL:https://fr.wikipedia.org/wiki/R%C3%A9gions_du_S%C3%A9n%C3%A9gal
 END:VEVENT
 BEGIN:VEVENT
 UID:20270104-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:📅 2010 · Burj Khalifa
@@ -485,22 +449,22 @@ URL:https://fr.wikipedia.org/wiki/Burj_Khalifa
 END:VEVENT
 BEGIN:VEVENT
 UID:20270104-2@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:💡 Cuisine indienne
-DESCRIPTION:La cuisine indienne recouvre une grande variété de cuisines r
- égionales d'Inde.\n\nhttps://fr.wikipedia.org/wiki/Cuisine_indienne\nThè
- me : Thème 15\n👍 https://github.com/cnbpf295f8-dev/calendrier-perso/is
- sues/new?title=vote%7Cup%7CTh%C3%A8me%2015%7C20270104-2%40calendrier-perso
- \n👎 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title
- =vote%7Cdown%7CTh%C3%A8me%2015%7C20270104-2%40calendrier-perso
+SUMMARY:📅 1957 · Patty Loveless
+DESCRIPTION:Il y a 70 ans : Patty Loveless (Patty Lee Ramey dite)\, chanteu
+ se américaine.\n\nhttps://fr.wikipedia.org/wiki/Patty_Loveless\nThème : 
+ Thème 09\n👍 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/
+ new?title=vote%7Cup%7CTh%C3%A8me%2009%7C20270104-2%40calendrier-perso\n
+ 👎 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=v
+ ote%7Cdown%7CTh%C3%A8me%2009%7C20270104-2%40calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Cuisine_indienne
+URL:https://fr.wikipedia.org/wiki/Patty_Loveless
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:💡 Muses
@@ -516,23 +480,24 @@ URL:https://fr.wikipedia.org/wiki/Muses
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:💡 Championnat du monde de Formule 1
-DESCRIPTION:Le championnat du monde de Formule 1 est un championnat de cour
- se automobile organisé par la Fédération internationale de l'automobile
- .\n\nhttps://fr.wikipedia.org/wiki/Championnat_du_monde_de_Formule_1\nThè
- me : Thème 16\n👍 https://github.com/cnbpf295f8-dev/calendrier-perso/is
- sues/new?title=vote%7Cup%7CTh%C3%A8me%2016%7C20270106-0%40calendrier-perso
- \n👎 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title
- =vote%7Cdown%7CTh%C3%A8me%2016%7C20270106-0%40calendrier-perso
+SUMMARY:💡 Flavio Briatore
+DESCRIPTION:Flavio Briatore\, né le 12 avril 1950 à Verzuolo\, est un hom
+ me d'affaires italien\, directeur commercial de Benetton puis directeur de
+ s écuries de Formule 1 Benetton Formula de 1989 à 1997 et Renault F1 Tea
+ m de 2000 à 2009…\n\nhttps://fr.wikipedia.org/wiki/Flavio_Briatore\nTh
+ ème : Thème 16\n👍 https://github.com/cnbpf295f8-dev/calendrier-perso/
+ issues/new?title=vote%7Cup%7CTh%C3%A8me%2016%7C20270106-0%40calendrier-per
+ so\n👎 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?tit
+ le=vote%7Cdown%7CTh%C3%A8me%2016%7C20270106-0%40calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Championnat_du_monde_de_Formule_1
+URL:https://fr.wikipedia.org/wiki/Flavio_Briatore
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:📅 1987 · Tripoli (Libye)
@@ -548,7 +513,7 @@ URL:https://fr.wikipedia.org/wiki/Tripoli_(Libye)
 END:VEVENT
 BEGIN:VEVENT
 UID:20270107-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:💡 Appropriation culturelle
@@ -568,7 +533,7 @@ URL:https://fr.wikipedia.org/wiki/Appropriation_culturelle
 END:VEVENT
 BEGIN:VEVENT
 UID:20270108-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:📅 1745 · Monarchie de Habsbourg
@@ -584,23 +549,24 @@ URL:https://fr.wikipedia.org/wiki/Monarchie_de_Habsbourg
 END:VEVENT
 BEGIN:VEVENT
 UID:20270108-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:💡 Langues par famille
-DESCRIPTION:Une famille de langues est un groupe de langues\, descendantes 
- d’une langue-ancêtre commune.\n\nhttps://fr.wikipedia.org/wiki/Langues_
- par_famille\nThème : Surprise 11\n👍 https://github.com/cnbpf295f8-dev/
- calendrier-perso/issues/new?title=vote%7Cup%7CSurprise%2011%7C20270108-1%4
- 0calendrier-perso\n👎 https://github.com/cnbpf295f8-dev/calendrier-perso
- /issues/new?title=vote%7Cdown%7CSurprise%2011%7C20270108-1%40calendrier-pe
- rso
+SUMMARY:💡 Arabe
+DESCRIPTION:L’arabe est une langue afro-asiatique de la famille des langu
+ es sémitiques. Avec un nombre de locuteurs estimé entre 449 millions et 
+ 480 millions de personnes\, au sein du monde arabe et de la diaspora arabe
+ .\n\nhttps://fr.wikipedia.org/wiki/Arabe\nThème : Surprise 11\n👍 https
+ ://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cup%7
+ CSurprise%2011%7C20270108-1%40calendrier-perso\n👎 https://github.com/cn
+ bpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cdown%7CSurprise%2011
+ %7C20270108-1%40calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Langues_par_famille
+URL:https://fr.wikipedia.org/wiki/Arabe
 END:VEVENT
 BEGIN:VEVENT
 UID:20270109-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:💡 Ingénierie sociale (sécurité de l'information)
@@ -618,7 +584,7 @@ URL:https://fr.wikipedia.org/wiki/Ing%C3%A9nierie_sociale_(s%C3%A9curit%C3%
 END:VEVENT
 BEGIN:VEVENT
 UID:20270110-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:💡 Frantz Fanon
@@ -635,55 +601,63 @@ URL:https://fr.wikipedia.org/wiki/Frantz_Fanon
 END:VEVENT
 BEGIN:VEVENT
 UID:20270110-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-SUMMARY:💡 Littérature d'enfance et de jeunesse
-DESCRIPTION:La littérature d'enfance et de jeunesse est un genre littérai
- re et un secteur des métiers du livre qui se spécialise\, par sa forme e
- t son contenu\, dans les publications destinées à la jeunesse.\n\nhttps:
- //fr.wikipedia.org/wiki/Litt%C3%A9rature_d'enfance_et_de_jeunesse\nThème 
- : Thème 11\n👍 https://github.com/cnbpf295f8-dev/calendrier-perso/issue
- s/new?title=vote%7Cup%7CTh%C3%A8me%2011%7C20270110-1%40calendrier-perso\n
- 👎 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=v
- ote%7Cdown%7CTh%C3%A8me%2011%7C20270110-1%40calendrier-perso
+SUMMARY:💡 Littérature suisse
+DESCRIPTION:La littérature suisse est la littérature d’expression além
+ anique\, romande\, suisse-italienne et romanche composée par des auteurs 
+ suisses. En raison de la multiplicité des langues en Suisse\, il n'existe
+  pas de littérature en langue vernaculaire\, mais il existe quatre tradit
+ ions littéraires autonomes.\n\nhttps://fr.wikipedia.org/wiki/Litt%C3%A9ra
+ ture_suisse\nThème : Thème 11\n👍 https://github.com/cnbpf295f8-dev/ca
+ lendrier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2011%7C20270110-1%4
+ 0calendrier-perso\n👎 https://github.com/cnbpf295f8-dev/calendrier-perso
+ /issues/new?title=vote%7Cdown%7CTh%C3%A8me%2011%7C20270110-1%40calendrier-
+ perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Litt%C3%A9rature_d'enfance_et_de_jeunesse
+URL:https://fr.wikipedia.org/wiki/Litt%C3%A9rature_suisse
 END:VEVENT
 BEGIN:VEVENT
 UID:20270111-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-SUMMARY:💡 Liste de sigles de trois caractères
-DESCRIPTION:Cet article contient une liste de sigles et d'acronymes de troi
- s caractères. Celle-ci est non exhaustive.\n\nhttps://fr.wikipedia.org/wi
- ki/Liste_de_sigles_de_trois_caract%C3%A8res\nThème : Surprise 03\n👍 ht
- tps://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cu
- p%7CSurprise%2003%7C20270111-0%40calendrier-perso\n👎 https://github.com
- /cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cdown%7CSurprise%2
- 003%7C20270111-0%40calendrier-perso
+SUMMARY:💡 Aéroport de Paris-Orly
+DESCRIPTION:L'aéroport de Paris-Orly est un aéroport international situé
+  à 10 km au sud de Paris\, couramment appelé aéroport d'Orly\, du nom 
+ de l'une des sept communes sur lesquelles il est situé. L'aéroport\, ses
+  aérogares et ses pistes sont réparties à cheval entre les département
+ s de l'Essonne et du Val-de-Marne. Il est placé sous l'autorité du préf
+ et de police de Paris.\n\nhttps://fr.wikipedia.org/wiki/A%C3%A9roport_de_P
+ aris-Orly\nThème : Surprise 03\n👍 https://github.com/cnbpf295f8-dev/ca
+ lendrier-perso/issues/new?title=vote%7Cup%7CSurprise%2003%7C20270111-0%40c
+ alendrier-perso\n👎 https://github.com/cnbpf295f8-dev/calendrier-perso/i
+ ssues/new?title=vote%7Cdown%7CSurprise%2003%7C20270111-0%40calendrier-pers
+ o
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Liste_de_sigles_de_trois_caract%C3%A8res
+URL:https://fr.wikipedia.org/wiki/A%C3%A9roport_de_Paris-Orly
 END:VEVENT
 BEGIN:VEVENT
 UID:20270111-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-SUMMARY:💡 Voyage en Italie
-DESCRIPTION:Voyage en Italie est un film franco-italien réalisé par Rober
- to Rossellini\, sorti en 1954.\n\nhttps://fr.wikipedia.org/wiki/Voyage_en_
- Italie\nThème : Thème 14\n👍 https://github.com/cnbpf295f8-dev/calendr
- ier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2014%7C20270111-1%40cale
- ndrier-perso\n👎 https://github.com/cnbpf295f8-dev/calendrier-perso/issu
- es/new?title=vote%7Cdown%7CTh%C3%A8me%2014%7C20270111-1%40calendrier-perso
+SUMMARY:💡 Le Voyage du Beagle
+DESCRIPTION:Le Voyage du Beagle est le titre le plus couramment donné au l
+ ivre de Charles Darwin\, publié en 1839 sous le titre Journal et Remarque
+ s et qui lui valut la célébrité ainsi que le respect de ses pairs.\n\nh
+ ttps://fr.wikipedia.org/wiki/Le_Voyage_du_Beagle\nThème : Thème 14\n👍
+  https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%
+ 7Cup%7CTh%C3%A8me%2014%7C20270111-1%40calendrier-perso\n👎 https://githu
+ b.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cdown%7CTh%C3
+ %A8me%2014%7C20270111-1%40calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Voyage_en_Italie
+URL:https://fr.wikipedia.org/wiki/Le_Voyage_du_Beagle
 END:VEVENT
 BEGIN:VEVENT
 UID:20270112-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:📅 2025 · Comores (pays)
@@ -699,7 +673,7 @@ URL:https://fr.wikipedia.org/wiki/Comores_(pays)
 END:VEVENT
 BEGIN:VEVENT
 UID:20270112-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:💡 Industrie textile
@@ -715,7 +689,7 @@ URL:https://fr.wikipedia.org/wiki/Industrie_textile
 END:VEVENT
 BEGIN:VEVENT
 UID:20270112-2@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:📅 1992 · Histoire du Mali
@@ -730,7 +704,7 @@ URL:https://fr.wikipedia.org/wiki/Histoire_du_Mali
 END:VEVENT
 BEGIN:VEVENT
 UID:20270113-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:💡 Lesbiennes of color
@@ -746,7 +720,7 @@ URL:https://fr.wikipedia.org/wiki/Lesbiennes_of_color
 END:VEVENT
 BEGIN:VEVENT
 UID:20270113-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:📅 1963 · Coup d'État de 1963 au Togo
@@ -762,7 +736,7 @@ URL:https://fr.wikipedia.org/wiki/Coup_d'%C3%89tat_de_1963_au_Togo
 END:VEVENT
 BEGIN:VEVENT
 UID:20270113-2@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:💡 Céramique (Athènes)
@@ -777,57 +751,57 @@ URL:https://fr.wikipedia.org/wiki/C%C3%A9ramique_(Ath%C3%A8nes)
 END:VEVENT
 BEGIN:VEVENT
 UID:20270114-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:💡 Château de la Poterie
-DESCRIPTION:Le château de la Poterie est un château situé à La Chapelle
- -sur-Erdre\, en France.\n\nhttps://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_l
- a_Poterie\nThème : Thème 10\n👍 https://github.com/cnbpf295f8-dev/cale
- ndrier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2010%7C20270114-0%40c
- alendrier-perso\n👎 https://github.com/cnbpf295f8-dev/calendrier-perso/i
- ssues/new?title=vote%7Cdown%7CTh%C3%A8me%2010%7C20270114-0%40calendrier-pe
- rso
+SUMMARY:💡 Poterie de Safi
+DESCRIPTION:La poterie de Safi est un style de poterie et céramique origin
+ aire de la ville côtière de Safi\, célèbre au Maroc et dans le monde p
+ our son style et la qualité de ses produits\, riches en couleurs et d'un 
+ design attrayant.…\n\nhttps://fr.wikipedia.org/wiki/Poterie_de_Safi\nTh
+ ème : Thème 10\n👍 https://github.com/cnbpf295f8-dev/calendrier-perso/
+ issues/new?title=vote%7Cup%7CTh%C3%A8me%2010%7C20270114-0%40calendrier-per
+ so\n👎 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?tit
+ le=vote%7Cdown%7CTh%C3%A8me%2010%7C20270114-0%40calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_la_Poterie
+URL:https://fr.wikipedia.org/wiki/Poterie_de_Safi
 END:VEVENT
 BEGIN:VEVENT
 UID:20270114-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:💡 Nemours
-DESCRIPTION:Nemours est une commune française située dans le département
-  de Seine-et-Marne en région Île-de-France. La ville est connue pour son
-  Château-Musée ainsi que pour le musée départemental de Préhistoire d
- 'Île-de-France.\n\nhttps://fr.wikipedia.org/wiki/Nemours\nThème : Thème
-  06\n👍 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?ti
- tle=vote%7Cup%7CTh%C3%A8me%2006%7C20270114-1%40calendrier-perso\n👎 http
- s://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cdow
- n%7CTh%C3%A8me%2006%7C20270114-1%40calendrier-perso
+SUMMARY:💡 Metropolitan Museum of Art
+DESCRIPTION:Le Metropolitan Museum of Art de New York est le plus grand mus
+ ée d'art des États-Unis et l'un des plus grands musées d'art au monde.\
+ n\nhttps://fr.wikipedia.org/wiki/Metropolitan_Museum_of_Art\nThème : Thè
+ me 06\n👍 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?
+ title=vote%7Cup%7CTh%C3%A8me%2006%7C20270114-1%40calendrier-perso\n👎 ht
+ tps://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cd
+ own%7CTh%C3%A8me%2006%7C20270114-1%40calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Nemours
+URL:https://fr.wikipedia.org/wiki/Metropolitan_Museum_of_Art
 END:VEVENT
 BEGIN:VEVENT
 UID:20270114-2@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:💡 Transit (astronomie)
-DESCRIPTION:Un transit est\, en astronomie\, le passage d'un objet céleste
-  entre l'observateur et un autre objet. Le premier objet paraît alors se 
- déplacer devant le deuxième.\n\nhttps://fr.wikipedia.org/wiki/Transit_(a
- stronomie)\nThème : Surprise 05\n👍 https://github.com/cnbpf295f8-dev/c
- alendrier-perso/issues/new?title=vote%7Cup%7CSurprise%2005%7C20270114-2%40
- calendrier-perso\n👎 https://github.com/cnbpf295f8-dev/calendrier-perso/
- issues/new?title=vote%7Cdown%7CSurprise%2005%7C20270114-2%40calendrier-per
- so
+SUMMARY:💡 Vide (astronomie)
+DESCRIPTION:En astronomie\, un vide est un espace dont la densité de mati
+ ère est extrêmement faible\, situé entre des filaments galactiques reli
+ ant des superamas\, les plus grandes structures de l'univers.\n\nhttps://f
+ r.wikipedia.org/wiki/Vide_(astronomie)\nThème : Surprise 05\n👍 https:/
+ /github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cup%7CS
+ urprise%2005%7C20270114-2%40calendrier-perso\n👎 https://github.com/cnbp
+ f295f8-dev/calendrier-perso/issues/new?title=vote%7Cdown%7CSurprise%2005%7
+ C20270114-2%40calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Transit_(astronomie)
+URL:https://fr.wikipedia.org/wiki/Vide_(astronomie)
 END:VEVENT
 BEGIN:VEVENT
 UID:20270115-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:📅 1973 · États-Unis
@@ -842,7 +816,7 @@ URL:https://fr.wikipedia.org/wiki/%C3%89tats-Unis
 END:VEVENT
 BEGIN:VEVENT
 UID:20270115-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:📅 2026 · Irène de Grèce (1942-2026)
@@ -858,7 +832,7 @@ URL:https://fr.wikipedia.org/wiki/Ir%C3%A8ne_de_Gr%C3%A8ce_(1942-2026)
 END:VEVENT
 BEGIN:VEVENT
 UID:20270115-2@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:💡 Umar Johnson
@@ -876,27 +850,26 @@ URL:https://fr.wikipedia.org/wiki/Umar_Johnson
 END:VEVENT
 BEGIN:VEVENT
 UID:20270116-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:💡 SkyTrain de Bangkok
-DESCRIPTION:Le SkyTrain de Bangkok est un métro composé de trois lignes a
- ériennes : la ligne Sukhumvit\, la ligne Silom et la ligne Gold. Les deu
- x premières lignes sont opérationnelles depuis décembre 1999\, après u
- n léger retard dû à la crise asiatique de 1997. La troisième ligne sou
- s forme de navette automatique est inaugurée en 2020. La population l'app
- elle communément รถไฟฟ้า ou BTS บีทีเอส.\n\nh
- ttps://fr.wikipedia.org/wiki/SkyTrain_de_Bangkok\nThème : Thème 14\n👍
-  https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%
- 7Cup%7CTh%C3%A8me%2014%7C20270116-0%40calendrier-perso\n👎 https://githu
- b.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cdown%7CTh%C3
- %A8me%2014%7C20270116-0%40calendrier-perso
+SUMMARY:💡 Bangkok Airways
+DESCRIPTION:Bangkok Airways est une compagnie aérienne privée de Thaïlan
+ de\, effectuant des vols intérieurs et des vols internationaux vers la Bi
+ rmanie\, le Cambodge\, Hong Kong\, l’Inde\, le Laos\, la Malaisie\, les 
+ Maldives\, Singapour et le Viêt Nam. Elle emploie 1 900 personnes. Elle
+  a transporté 6 millions de passagers en 2017.\n\nhttps://fr.wikipedia.or
+ g/wiki/Bangkok_Airways\nThème : Thème 14\n👍 https://github.com/cnbpf2
+ 95f8-dev/calendrier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2014%7C2
+ 0270116-0%40calendrier-perso\n👎 https://github.com/cnbpf295f8-dev/calen
+ drier-perso/issues/new?title=vote%7Cdown%7CTh%C3%A8me%2014%7C20270116-0%40
+ calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/SkyTrain_de_Bangkok
+URL:https://fr.wikipedia.org/wiki/Bangkok_Airways
 END:VEVENT
 BEGIN:VEVENT
 UID:20270117-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:📅 1970 · Billy Stewart
@@ -911,7 +884,7 @@ URL:https://fr.wikipedia.org/wiki/Billy_Stewart
 END:VEVENT
 BEGIN:VEVENT
 UID:20270118-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:📅 1990 · Gorgui Dieng
@@ -926,7 +899,7 @@ URL:https://fr.wikipedia.org/wiki/Gorgui_Dieng
 END:VEVENT
 BEGIN:VEVENT
 UID:20270119-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:📅 2001 · Voyage au bout de la nuit
@@ -944,7 +917,7 @@ URL:https://fr.wikipedia.org/wiki/Voyage_au_bout_de_la_nuit
 END:VEVENT
 BEGIN:VEVENT
 UID:20270120-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:📅 1950 · Mahamane Ousmane
@@ -960,7 +933,7 @@ URL:https://fr.wikipedia.org/wiki/Mahamane_Ousmane
 END:VEVENT
 BEGIN:VEVENT
 UID:20270120-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:📅 1503 · Séville
@@ -976,42 +949,43 @@ URL:https://fr.wikipedia.org/wiki/S%C3%A9ville
 END:VEVENT
 BEGIN:VEVENT
 UID:20270121-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-SUMMARY:💡 Nord-Pas-de-Calais
-DESCRIPTION:Le Nord-Pas-de-Calais est une ancienne région française. Elle
-  était bordée au sud par l'ancienne région Picardie\, au nord-est par l
- a Belgique et à l'ouest et au nord par la Manche et la mer du Nord. Elle 
- était composée de deux départements\, le Nord et le Pas-de-Calais. Avec
-  326 hab/km2\, elle comptait parmi les régions d'Europe les plus densém
- ent peuplées.\n\nhttps://fr.wikipedia.org/wiki/Nord-Pas-de-Calais\nThème
-  : Surprise 13\n👍 https://github.com/cnbpf295f8-dev/calendrier-perso/is
- sues/new?title=vote%7Cup%7CSurprise%2013%7C20270121-0%40calendrier-perso\n
- 👎 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=v
- ote%7Cdown%7CSurprise%2013%7C20270121-0%40calendrier-perso
+SUMMARY:💡 James Watt
+DESCRIPTION:James Watt\, né le 19 janvier 1736 à Greenock en Écosse et m
+ ort le 25 août 1819 à Heathfield Hall\, dans sa maison à Handsworth\, e
+ st un ingénieur écossais dont les améliorations sur la machine à vapeu
+ r furent une des étapes clé dans la révolution industrielle. Il a anim
+ é la Lunar Society de Birmingham. En hommage à ses recherches\, le watt\
+ , a été donné à l'Unité internationale de puissance\, ou de flux éne
+ rgétique.\n\nhttps://fr.wikipedia.org/wiki/James_Watt\nThème : Surprise 
+ 13\n👍 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?tit
+ le=vote%7Cup%7CSurprise%2013%7C20270121-0%40calendrier-perso\n👎 https:/
+ /github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cdown%7
+ CSurprise%2013%7C20270121-0%40calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Nord-Pas-de-Calais
+URL:https://fr.wikipedia.org/wiki/James_Watt
 END:VEVENT
 BEGIN:VEVENT
 UID:20270121-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-SUMMARY:💡 Histoire d'un voyage
-DESCRIPTION:L’Histoire d'un voyage fait en la terre du Brésil\, autremen
- t dite Amérique est un récit de voyage de Jean de Léry publié en 1578.
- \n\nhttps://fr.wikipedia.org/wiki/Histoire_d'un_voyage\nThème : Thème 14
- \n👍 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title
- =vote%7Cup%7CTh%C3%A8me%2014%7C20270121-1%40calendrier-perso\n👎 https:/
- /github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cdown%7
- CTh%C3%A8me%2014%7C20270121-1%40calendrier-perso
+SUMMARY:💡 Christophe Colomb
+DESCRIPTION:Christophe Colomb est un navigateur génois\, né en 1451 sur l
+ e territoire de la république de Gênes et mort le 20 mai 1506 à Vallado
+ lid (Espagne).\n\nhttps://fr.wikipedia.org/wiki/Christophe_Colomb\nThème 
+ : Thème 14\n👍 https://github.com/cnbpf295f8-dev/calendrier-perso/issue
+ s/new?title=vote%7Cup%7CTh%C3%A8me%2014%7C20270121-1%40calendrier-perso\n
+ 👎 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=v
+ ote%7Cdown%7CTh%C3%A8me%2014%7C20270121-1%40calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Histoire_d'un_voyage
+URL:https://fr.wikipedia.org/wiki/Christophe_Colomb
 END:VEVENT
 BEGIN:VEVENT
 UID:20270121-2@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:📅 2005 · Theun de Vries
@@ -1026,7 +1000,7 @@ URL:https://fr.wikipedia.org/wiki/Theun_de_Vries
 END:VEVENT
 BEGIN:VEVENT
 UID:20270122-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:💡 Hello Watt
@@ -1049,7 +1023,7 @@ URL:https://fr.wikipedia.org/wiki/Hello_Watt
 END:VEVENT
 BEGIN:VEVENT
 UID:20270123-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:📅 2025 · Madior Diouf
@@ -1064,61 +1038,55 @@ URL:https://fr.wikipedia.org/wiki/Madior_Diouf
 END:VEVENT
 BEGIN:VEVENT
 UID:20270123-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:💡 Université Marie-et-Louis-Pasteur
-DESCRIPTION:L'université Marie-et-Louis-Pasteur (UMLP)\, anciennement univ
- ersité de Franche-Comté\, est une université française fondée en 1423
- \, établissement public expérimental (EPE)\, dont le siège est à Besan
- çon. Elle est constituée de 12 composantes qui sont soit des unités de 
- formation et de recherche (UFR)\, plus communément appelées facultés\, 
- soit des écoles ou des instituts. Elle est répartie sur six sites en Fra
- nche-Comté : Besançon\, Belfort\, Montbéliard\, Vesoul\, Lons-le-Sauni
- er et Dole.\n\nhttps://fr.wikipedia.org/wiki/Universit%C3%A9_Marie-et-Loui
- s-Pasteur\nThème : Thème 03\n👍 https://github.com/cnbpf295f8-dev/cale
- ndrier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2003%7C20270123-1%40c
- alendrier-perso\n👎 https://github.com/cnbpf295f8-dev/calendrier-perso/i
- ssues/new?title=vote%7Cdown%7CTh%C3%A8me%2003%7C20270123-1%40calendrier-pe
- rso
+SUMMARY:💡 Ilaria Cucchi
+DESCRIPTION:Ilaria Cucchi\, née le 22 juin 1974 à Rome\, est une militant
+ e italienne des droits humains et une femme politique. Elle est sénatrice
+  depuis 2022.\n\nhttps://fr.wikipedia.org/wiki/Ilaria_Cucchi\nThème : Th
+ ème 08\n👍 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/ne
+ w?title=vote%7Cup%7CTh%C3%A8me%2008%7C20270123-1%40calendrier-perso\n👎 
+ https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7
+ Cdown%7CTh%C3%A8me%2008%7C20270123-1%40calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Universit%C3%A9_Marie-et-Louis-Pasteur
+URL:https://fr.wikipedia.org/wiki/Ilaria_Cucchi
 END:VEVENT
 BEGIN:VEVENT
 UID:20270123-2@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:📅 1983 · Satellite artificiel
-DESCRIPTION:Il y a 44 ans : un satellite soviétique à pile nucléaire plo
- nge dans l'atmosphère et se désintègre au-dessus de l'océan Indien.\n\
- nhttps://fr.wikipedia.org/wiki/Satellite_artificiel\nThème : Thème 02\n
- 👍 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=v
- ote%7Cup%7CTh%C3%A8me%2002%7C20270123-2%40calendrier-perso\n👎 https://g
- ithub.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cdown%7CT
- h%C3%A8me%2002%7C20270123-2%40calendrier-perso
+SUMMARY:📅 1846 · Abolition de l'esclavage en Tunisie
+DESCRIPTION:Il y a 181 ans : abolition de l'esclavage en Tunisie.\n\nhttps:
+ //fr.wikipedia.org/wiki/Abolition_de_l'esclavage_en_Tunisie\nThème : Thè
+ me 08\n👍 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?
+ title=vote%7Cup%7CTh%C3%A8me%2008%7C20270123-2%40calendrier-perso\n👎 ht
+ tps://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cd
+ own%7CTh%C3%A8me%2008%7C20270123-2%40calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Satellite_artificiel
+URL:https://fr.wikipedia.org/wiki/Abolition_de_l'esclavage_en_Tunisie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270124-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:💡 Design textile
-DESCRIPTION:Le design textile correspond à l'ensemble des activités liée
- s à la conception d'étoffes et de surfaces issues de la transformation d
- e fibres textiles.\n\nhttps://fr.wikipedia.org/wiki/Design_textile\nThème
-  : Thème 13\n👍 https://github.com/cnbpf295f8-dev/calendrier-perso/issu
- es/new?title=vote%7Cup%7CTh%C3%A8me%2013%7C20270124-0%40calendrier-perso\n
- 👎 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=v
- ote%7Cdown%7CTh%C3%A8me%2013%7C20270124-0%40calendrier-perso
+SUMMARY:💡 Polaire (textile)
+DESCRIPTION:Les textiles dits polaires sont des textiles synthétiques isol
+ ants constitués de polytéréphtalate d'éthylène (PET) et d'autres fibr
+ es synthétiques\, caractérisé par une « pilosité importante cachant 
+ la structure textile s…\n\nhttps://fr.wikipedia.org/wiki/Polaire_(textil
+ e)\nThème : Thème 13\n👍 https://github.com/cnbpf295f8-dev/calendrier-
+ perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2013%7C20270124-0%40calendri
+ er-perso\n👎 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/n
+ ew?title=vote%7Cdown%7CTh%C3%A8me%2013%7C20270124-0%40calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Design_textile
+URL:https://fr.wikipedia.org/wiki/Polaire_(textile)
 END:VEVENT
 BEGIN:VEVENT
 UID:20270124-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:💡 Axolotl
@@ -1134,7 +1102,7 @@ URL:https://fr.wikipedia.org/wiki/Axolotl
 END:VEVENT
 BEGIN:VEVENT
 UID:20270125-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:💡 Frank Barat
@@ -1149,23 +1117,23 @@ URL:https://fr.wikipedia.org/wiki/Frank_Barat
 END:VEVENT
 BEGIN:VEVENT
 UID:20270126-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
-SUMMARY:💡 Centre d'art contemporain
-DESCRIPTION:Un centre d'art contemporain (CAC) ou plus simplement centre d'
- art est un lieu qui présente le travail d'artistes plasticiens contempora
- ins.\n\nhttps://fr.wikipedia.org/wiki/Centre_d'art_contemporain\nThème : 
- Thème 10\n👍 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/
- new?title=vote%7Cup%7CTh%C3%A8me%2010%7C20270126-0%40calendrier-perso\n
- 👎 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=v
- ote%7Cdown%7CTh%C3%A8me%2010%7C20270126-0%40calendrier-perso
+SUMMARY:💡 Art contemporain japonais
+DESCRIPTION:L'art contemporain japonais a subi la plupart des influences de
+  l'art contemporain mondial.\n\nhttps://fr.wikipedia.org/wiki/Art_contempo
+ rain_japonais\nThème : Thème 10\n👍 https://github.com/cnbpf295f8-dev/
+ calendrier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2010%7C20270126-0
+ %40calendrier-perso\n👎 https://github.com/cnbpf295f8-dev/calendrier-per
+ so/issues/new?title=vote%7Cdown%7CTh%C3%A8me%2010%7C20270126-0%40calendrie
+ r-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Centre_d'art_contemporain
+URL:https://fr.wikipedia.org/wiki/Art_contemporain_japonais
 END:VEVENT
 BEGIN:VEVENT
 UID:20270126-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:📅 1990 · Sergio Pérez
@@ -1180,24 +1148,26 @@ URL:https://fr.wikipedia.org/wiki/Sergio_P%C3%A9rez
 END:VEVENT
 BEGIN:VEVENT
 UID:20270127-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-SUMMARY:💡 Patricia Bell-Scott
-DESCRIPTION:Patricia Bell-Scott est une écrivaine et universitaire améric
- aine\, née en 1950. Spécialiste du féminisme noir\, elle est actuelleme
- nt professeure émérite à l'Université de Géorgie\, aux États-Unis.\n
- \nhttps://fr.wikipedia.org/wiki/Patricia_Bell-Scott\nThème : Thème 01\n
- 👍 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=v
- ote%7Cup%7CTh%C3%A8me%2001%7C20270127-0%40calendrier-perso\n👎 https://g
- ithub.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cdown%7CT
- h%C3%A8me%2001%7C20270127-0%40calendrier-perso
+SUMMARY:💡 Combahee River Collective
+DESCRIPTION:Le Combahee River Collective est une organisation féministe le
+ sbienne radicale\, active de 1974 à 1980 à Boston. Elle est notamment co
+ nnue pour sa « Déclaration du Combahee River Collective » (1977)\, un
+  des textes clés du Black feminism\, qui aurait notamment été le premie
+ r à utiliser l'expression identity politics.\n\nhttps://fr.wikipedia.org/
+ wiki/Combahee_River_Collective\nThème : Thème 01\n👍 https://github.co
+ m/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%
+ 2001%7C20270127-0%40calendrier-perso\n👎 https://github.com/cnbpf295f8-d
+ ev/calendrier-perso/issues/new?title=vote%7Cdown%7CTh%C3%A8me%2001%7C20270
+ 127-0%40calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Patricia_Bell-Scott
+URL:https://fr.wikipedia.org/wiki/Combahee_River_Collective
 END:VEVENT
 BEGIN:VEVENT
 UID:20270128-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:💡 L'Âge de glace : Le Réveil du volcan
@@ -1215,7 +1185,7 @@ URL:https://fr.wikipedia.org/wiki/L'%C3%82ge_de_glace_%3A_Le_R%C3%A9veil_du
 END:VEVENT
 BEGIN:VEVENT
 UID:20270128-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:📅 2024 · Niger
@@ -1230,7 +1200,7 @@ URL:https://fr.wikipedia.org/wiki/Niger
 END:VEVENT
 BEGIN:VEVENT
 UID:20270128-2@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:📅 2017 · Juge fédéral des États-Unis
@@ -1249,81 +1219,74 @@ URL:https://fr.wikipedia.org/wiki/Juge_f%C3%A9d%C3%A9ral_des_%C3%89tats-Uni
 END:VEVENT
 BEGIN:VEVENT
 UID:20270129-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
-SUMMARY:📅 2009 · Grève
-DESCRIPTION:Il y a 18 ans : grève nationale française interprofessionnell
- e pour la « défense de l'emploi\, des salaires\, du pouvoir d'achat et 
- des services publics »\, à l'appel de huit confédérations syndicales 
- (CGT\, CFDT\, CFE-CGC\, CFTC\, FO\, FSU\, So…\n\nhttps://fr.wikipedia.or
- g/wiki/Gr%C3%A8ve\nThème : Surprise 02\n👍 https://github.com/cnbpf295f
- 8-dev/calendrier-perso/issues/new?title=vote%7Cup%7CSurprise%2002%7C202701
- 29-0%40calendrier-perso\n👎 https://github.com/cnbpf295f8-dev/calendrier
- -perso/issues/new?title=vote%7Cdown%7CSurprise%2002%7C20270129-0%40calendr
- ier-perso
+SUMMARY:💡 The Stranded
+DESCRIPTION:The Stranded\, ou Au creux des vagues au Québec\, est une sér
+ ie télévisée de thriller fantastique à énigme thaïlandaise en sept 
+ épisodes de 50 minutes\, créée par Christian Durso et mise en ligne mo
+ ndialement le 15 novembre…\n\nhttps://fr.wikipedia.org/wiki/The_Stranded
+ \nThème : Thème 04\n👍 https://github.com/cnbpf295f8-dev/calendrier-pe
+ rso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2004%7C20270129-0%40calendrier
+ -perso\n👎 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new
+ ?title=vote%7Cdown%7CTh%C3%A8me%2004%7C20270129-0%40calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Gr%C3%A8ve
+URL:https://fr.wikipedia.org/wiki/The_Stranded
 END:VEVENT
 BEGIN:VEVENT
 UID:20270129-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
-SUMMARY:💡 Rêve parisien
-DESCRIPTION:Rêve parisien est un poème de Charles Baudelaire publié dans
-  la section Tableaux parisiens des Fleurs du mal. Il est dédié à Consta
- ntin Guys.\n\nhttps://fr.wikipedia.org/wiki/R%C3%AAve_parisien\nThème : T
- hème 06\n👍 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/n
- ew?title=vote%7Cup%7CTh%C3%A8me%2006%7C20270129-1%40calendrier-perso\n👎
-  https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%
- 7Cdown%7CTh%C3%A8me%2006%7C20270129-1%40calendrier-perso
+SUMMARY:💡 Le Nom de la rose (film)
+DESCRIPTION:Le Nom de la rose est un film issu d'une coproduction cinémato
+ graphique internationale germano-italo-française\, réalisé par Jean-Jac
+ ques Annaud et sorti en 1986. Le scénario est adapté du roman de l'écri
+ vain Umberto Eco\, paru en 1980.\n\nhttps://fr.wikipedia.org/wiki/Le_Nom_d
+ e_la_rose_(film)\nThème : Thème 12\n👍 https://github.com/cnbpf295f8-d
+ ev/calendrier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2012%7C2027012
+ 9-1%40calendrier-perso\n👎 https://github.com/cnbpf295f8-dev/calendrier-
+ perso/issues/new?title=vote%7Cdown%7CTh%C3%A8me%2012%7C20270129-1%40calend
+ rier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/R%C3%AAve_parisien
+URL:https://fr.wikipedia.org/wiki/Le_Nom_de_la_rose_(film)
 END:VEVENT
 BEGIN:VEVENT
 UID:20270129-2@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
-SUMMARY:💡 Hercule Poirot
-DESCRIPTION:Hercule Poirot est un détective belge de fiction créé par la
-  romancière anglaise Agatha Christie.\n\nhttps://fr.wikipedia.org/wiki/He
- rcule_Poirot\nThème : Thème 11\n👍 https://github.com/cnbpf295f8-dev/c
- alendrier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2011%7C20270129-2%
- 40calendrier-perso\n👎 https://github.com/cnbpf295f8-dev/calendrier-pers
- o/issues/new?title=vote%7Cdown%7CTh%C3%A8me%2011%7C20270129-2%40calendrier
- -perso
+SUMMARY:📅 1924 · Marcelle Ferron
+DESCRIPTION:Il y a 103 ans : Marcelle Ferron\, artiste peintre et maître v
+ errier québécoise († 19 novembre 2001).\n\nhttps://fr.wikipedia.org/wi
+ ki/Marcelle_Ferron\nThème : Thème 10\n👍 https://github.com/cnbpf295f8
+ -dev/calendrier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2010%7C20270
+ 129-2%40calendrier-perso\n👎 https://github.com/cnbpf295f8-dev/calendrie
+ r-perso/issues/new?title=vote%7Cdown%7CTh%C3%A8me%2010%7C20270129-2%40cale
+ ndrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Hercule_Poirot
+URL:https://fr.wikipedia.org/wiki/Marcelle_Ferron
 END:VEVENT
 BEGIN:VEVENT
 UID:20270130-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:💡 Officiers généraux de l'armée des États confédérés
-DESCRIPTION:Les officiers généraux de l'armée des États confédérés (
- CSA) sont les chefs militaires supérieurs des États confédérés pendan
- t la guerre de Sécession de 1861 à 1865. Ils étaient souvent d’ancien
- s officiers de l'armée des États-Unis avant la guerre de Sécession\, ta
- ndis que les autres ont reçu le grade en fonction de leur mérite ou lors
- que la nécessité le demandait. La plupart des généraux confédérés a
- vaient besoin de la confirmation du Congrès confédéré\, comme les futu
- rs généraux des forces armées modernes des États-Unis.\n\nhttps://fr.w
- ikipedia.org/wiki/Officiers_g%C3%A9n%C3%A9raux_de_l'arm%C3%A9e_des_%C3%89t
- ats_conf%C3%A9d%C3%A9r%C3%A9s\nThème : Thème 17\n👍 https://github.com
- /cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2
- 017%7C20270130-0%40calendrier-perso\n👎 https://github.com/cnbpf295f8-de
- v/calendrier-perso/issues/new?title=vote%7Cdown%7CTh%C3%A8me%2017%7C202701
- 30-0%40calendrier-perso
+SUMMARY:💡 Caroline Fourest
+DESCRIPTION:Caroline Fourest\, née le 19 septembre 1975 à Aix-en-Provence
+  (Bouches-du-Rhône)\, est une journaliste\, essayiste\, polémiste et ré
+ alisatrice française.\n\nhttps://fr.wikipedia.org/wiki/Caroline_Fourest\n
+ Thème : Thème 17\n👍 https://github.com/cnbpf295f8-dev/calendrier-pers
+ o/issues/new?title=vote%7Cup%7CTh%C3%A8me%2017%7C20270130-0%40calendrier-p
+ erso\n👎 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?t
+ itle=vote%7Cdown%7CTh%C3%A8me%2017%7C20270130-0%40calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Officiers_g%C3%A9n%C3%A9raux_de_l'arm%C3%
- A9e_des_%C3%89tats_conf%C3%A9d%C3%A9r%C3%A9s
+URL:https://fr.wikipedia.org/wiki/Caroline_Fourest
 END:VEVENT
 BEGIN:VEVENT
 UID:20270130-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:💡 Montmartre
@@ -1339,7 +1302,7 @@ URL:https://fr.wikipedia.org/wiki/Montmartre
 END:VEVENT
 BEGIN:VEVENT
 UID:20270131-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:💡 Droit du travail
@@ -1355,25 +1318,24 @@ URL:https://fr.wikipedia.org/wiki/Droit_du_travail
 END:VEVENT
 BEGIN:VEVENT
 UID:20270131-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:💡 Film pornographique
-DESCRIPTION:Un film pornographique — aussi abrégé film porno et appel
- é film X\, film de charme\, film pour adultes\, film hard ou film rose 
- — est un film à visée érogène contenant des scènes où le rapport s
- exuel\, non simulé\, est montré…\n\nhttps://fr.wikipedia.org/wiki/Film
- _pornographique\nThème : Thème 12\n👍 https://github.com/cnbpf295f8-de
- v/calendrier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2012%7C20270131
- -1%40calendrier-perso\n👎 https://github.com/cnbpf295f8-dev/calendrier-p
- erso/issues/new?title=vote%7Cdown%7CTh%C3%A8me%2012%7C20270131-1%40calendr
- ier-perso
+SUMMARY:💡 Le père Noël est une ordure (film)
+DESCRIPTION:Le père Noël est une ordure est un film comique et burlesque 
+ français de Jean-Marie Poiré\, sorti en 1982.\n\nhttps://fr.wikipedia.or
+ g/wiki/Le_p%C3%A8re_No%C3%ABl_est_une_ordure_(film)\nThème : Thème 12\n
+ 👍 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=v
+ ote%7Cup%7CTh%C3%A8me%2012%7C20270131-1%40calendrier-perso\n👎 https://g
+ ithub.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cdown%7CT
+ h%C3%A8me%2012%7C20270131-1%40calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Film_pornographique
+URL:https://fr.wikipedia.org/wiki/Le_p%C3%A8re_No%C3%ABl_est_une_ordure_(fi
+ lm)
 END:VEVENT
 BEGIN:VEVENT
 UID:20270131-2@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:📅 1858 · André Antoine (homme de théâtre)
@@ -1390,7 +1352,7 @@ URL:https://fr.wikipedia.org/wiki/Andr%C3%A9_Antoine_(homme_de_th%C3%A9%C3%
 END:VEVENT
 BEGIN:VEVENT
 UID:20270201-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:📅 1563 · Menas d'Éthiopie
@@ -1405,7 +1367,7 @@ URL:https://fr.wikipedia.org/wiki/Menas_d'%C3%89thiopie
 END:VEVENT
 BEGIN:VEVENT
 UID:20270201-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:💡 Kanvô
@@ -1423,7 +1385,7 @@ URL:https://fr.wikipedia.org/wiki/Kanv%C3%B4
 END:VEVENT
 BEGIN:VEVENT
 UID:20270201-2@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:📅 1979 · Ayatollah
@@ -1438,24 +1400,24 @@ URL:https://fr.wikipedia.org/wiki/Ayatollah
 END:VEVENT
 BEGIN:VEVENT
 UID:20270202-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
-SUMMARY:💡 MC Dricka
-DESCRIPTION:MC Dricka\, née en 1998\, est une chanteuse brésilienne de fu
- nk carioca célèbre en tant que femme noire des banlieues ouvertement les
- bienne. Elle est surnommée « Reinha dos Fluxos ».\n\nhttps://fr.wikip
- edia.org/wiki/MC_Dricka\nThème : Thème 01\n👍 https://github.com/cnbpf
- 295f8-dev/calendrier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2001%7C
- 20270202-0%40calendrier-perso\n👎 https://github.com/cnbpf295f8-dev/cale
- ndrier-perso/issues/new?title=vote%7Cdown%7CTh%C3%A8me%2001%7C20270202-0%4
- 0calendrier-perso
+SUMMARY:💡 Lesbiennes radicales
+DESCRIPTION:Le mouvement des lesbiennes radicales est apparu en France en 1
+ 980. Il est devenu une organisation en 1981 sous le nom de Front des lesbi
+ ennes radicales (FLR). Une filiale de ce mouvement s'est développée peu 
+ après au Québec.\n\nhttps://fr.wikipedia.org/wiki/Lesbiennes_radicales\n
+ Thème : Thème 01\n👍 https://github.com/cnbpf295f8-dev/calendrier-pers
+ o/issues/new?title=vote%7Cup%7CTh%C3%A8me%2001%7C20270202-0%40calendrier-p
+ erso\n👎 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?t
+ itle=vote%7Cdown%7CTh%C3%A8me%2001%7C20270202-0%40calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/MC_Dricka
+URL:https://fr.wikipedia.org/wiki/Lesbiennes_radicales
 END:VEVENT
 BEGIN:VEVENT
 UID:20270203-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:💡 Philippe d'Orléans (1640-1701)
@@ -1473,31 +1435,25 @@ URL:https://fr.wikipedia.org/wiki/Philippe_d'Orl%C3%A9ans_(1640-1701)
 END:VEVENT
 BEGIN:VEVENT
 UID:20270204-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-SUMMARY:💡 Burkinabè en France
-DESCRIPTION:L'expression burkinabè en France désigne les personnes nées 
- au Burkina Faso qui se sont ensuite installées en France\, ainsi que leur
- s descendants et les personnes d’origine burkinabè dont au moins l’un
-  des parents possède la nationalité burkinabè. Cette migration transcon
- tinentale constitue l’une des principales communautés burkinabè établ
- ies hors d’Afrique\, en grande partie grâce à des liens culturels et h
- istoriques communs et de l’usage largement répandu du français. Cette 
- présence s’inscrit également dans l’histoire du pays\, qui fut une c
- olonie française sous le nom de Haute-Volta française jusqu’à son acc
- ession à l’indépendance en 1960.\n\nhttps://fr.wikipedia.org/wiki/Burk
- inab%C3%A8_en_France\nThème : Thème 02\n👍 https://github.com/cnbpf295
- f8-dev/calendrier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2002%7C202
- 70204-0%40calendrier-perso\n👎 https://github.com/cnbpf295f8-dev/calendr
- ier-perso/issues/new?title=vote%7Cdown%7CTh%C3%A8me%2002%7C20270204-0%40ca
- lendrier-perso
+SUMMARY:💡 Thèmes LGBTQ dans les mythologies de la diaspora africaine
+DESCRIPTION:Les mythologies de la diaspora africaine\, notamment celles du 
+ vaudou\, de la Santeria et du Candomblé\, intègrent divers thèmes liés
+  à l’identité et aux expressions LGBT.\n\nhttps://fr.wikipedia.org/wik
+ i/Th%C3%A8mes_LGBTQ_dans_les_mythologies_de_la_diaspora_africaine\nThème 
+ : Thème 02\n👍 https://github.com/cnbpf295f8-dev/calendrier-perso/issue
+ s/new?title=vote%7Cup%7CTh%C3%A8me%2002%7C20270204-0%40calendrier-perso\n
+ 👎 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=v
+ ote%7Cdown%7CTh%C3%A8me%2002%7C20270204-0%40calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Burkinab%C3%A8_en_France
+URL:https://fr.wikipedia.org/wiki/Th%C3%A8mes_LGBTQ_dans_les_mythologies_de
+ _la_diaspora_africaine
 END:VEVENT
 BEGIN:VEVENT
 UID:20270205-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:📅 1835 · Dimítrios Vikélas
@@ -1513,46 +1469,39 @@ URL:https://fr.wikipedia.org/wiki/Dim%C3%ADtrios_Vik%C3%A9las
 END:VEVENT
 BEGIN:VEVENT
 UID:20270205-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
-SUMMARY:💡 Ministère de l'Écologie (France)
-DESCRIPTION:Le ministère de l'Écologie est\, en France\, l'administration
-  chargée de préparer et mettre en œuvre la politique du Gouvernement da
- ns les domaines du développement durable\, de l'environnement et des tech
- nologies vertes\, de la transition énergétique et de l'énergie\, du cli
- mat\, de la prévention des risques naturels et technologiques\, de la sé
- curité industrielle\, des transports et de leurs infrastructures et de l'
- équipement.\n\nhttps://fr.wikipedia.org/wiki/Minist%C3%A8re_de_l'%C3%89co
- logie_(France)\nThème : Thème 03\n👍 https://github.com/cnbpf295f8-dev
- /calendrier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2003%7C20270205-
- 1%40calendrier-perso\n👎 https://github.com/cnbpf295f8-dev/calendrier-pe
- rso/issues/new?title=vote%7Cdown%7CTh%C3%A8me%2003%7C20270205-1%40calendri
- er-perso
+SUMMARY:💡 Écologie évolutive
+DESCRIPTION:L'écologie évolutive est une branche de la biologie évolutiv
+ e et de l'écologie.\n\nhttps://fr.wikipedia.org/wiki/%C3%89cologie_%C3%A9
+ volutive\nThème : Thème 03\n👍 https://github.com/cnbpf295f8-dev/calen
+ drier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2003%7C20270205-1%40ca
+ lendrier-perso\n👎 https://github.com/cnbpf295f8-dev/calendrier-perso/is
+ sues/new?title=vote%7Cdown%7CTh%C3%A8me%2003%7C20270205-1%40calendrier-per
+ so
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Minist%C3%A8re_de_l'%C3%89cologie_(France
- )
+URL:https://fr.wikipedia.org/wiki/%C3%89cologie_%C3%A9volutive
 END:VEVENT
 BEGIN:VEVENT
 UID:20270206-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:💡 Jeanne Vicérial
-DESCRIPTION:Jeanne Vicérial\, née en 1991 à L'Isle-sur-la-Sorgue\, est u
- ne artiste plasticienne et designeuse française. Tournée dès l’adoles
- cence vers la confection vestimentaire\, elle a inventé la technique text
- ile du tricotissage.\n\nhttps://fr.wikipedia.org/wiki/Jeanne_Vic%C3%A9rial
- \nThème : Thème 10\n👍 https://github.com/cnbpf295f8-dev/calendrier-pe
- rso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2010%7C20270206-0%40calendrier
- -perso\n👎 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new
- ?title=vote%7Cdown%7CTh%C3%A8me%2010%7C20270206-0%40calendrier-perso
+SUMMARY:💡 Raphaële Bidault-Waddington
+DESCRIPTION:Raphaële Bidault-Waddington est une artiste plasticienne\, aut
+ eure et prospectiviste française.\n\nhttps://fr.wikipedia.org/wiki/Rapha%
+ C3%ABle_Bidault-Waddington\nThème : Thème 10\n👍 https://github.com/cn
+ bpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2010
+ %7C20270206-0%40calendrier-perso\n👎 https://github.com/cnbpf295f8-dev/c
+ alendrier-perso/issues/new?title=vote%7Cdown%7CTh%C3%A8me%2010%7C20270206-
+ 0%40calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Jeanne_Vic%C3%A9rial
+URL:https://fr.wikipedia.org/wiki/Rapha%C3%ABle_Bidault-Waddington
 END:VEVENT
 BEGIN:VEVENT
 UID:20270207-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:📅 1974 · Steve Nash
@@ -1567,7 +1516,7 @@ URL:https://fr.wikipedia.org/wiki/Steve_Nash
 END:VEVENT
 BEGIN:VEVENT
 UID:20270207-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:📅 1653 · Nicolas Fouquet
@@ -1582,7 +1531,7 @@ URL:https://fr.wikipedia.org/wiki/Nicolas_Fouquet
 END:VEVENT
 BEGIN:VEVENT
 UID:20270208-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:📅 2020 · Fusillade de Nakhon Ratchasima
@@ -1598,7 +1547,7 @@ URL:https://fr.wikipedia.org/wiki/Fusillade_de_Nakhon_Ratchasima
 END:VEVENT
 BEGIN:VEVENT
 UID:20270208-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:📅 2005 · Gaston Rahier
@@ -1613,45 +1562,45 @@ URL:https://fr.wikipedia.org/wiki/Gaston_Rahier
 END:VEVENT
 BEGIN:VEVENT
 UID:20270208-2@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
-SUMMARY:💡 The Medium (film\, 2021)
-DESCRIPTION:The Medium est un film d'horreur surnaturel thaïlandais et sud
- -coréen de 2021\, réalisé par Banjong Pisanthanakun et produit par Na H
- ong-jin.\n\nhttps://fr.wikipedia.org/wiki/The_Medium_(film%2C_2021)\nThèm
- e : Thème 04\n👍 https://github.com/cnbpf295f8-dev/calendrier-perso/iss
- ues/new?title=vote%7Cup%7CTh%C3%A8me%2004%7C20270208-2%40calendrier-perso\
- n👎 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=
- vote%7Cdown%7CTh%C3%A8me%2004%7C20270208-2%40calendrier-perso
+SUMMARY:💡 Oncle Boonmee\, celui qui se souvient de ses vies antérieures
+DESCRIPTION:Oncle Boonmee\, celui qui se souvient de ses vies antérieures 
+ est un film thaïlandais du réalisateur Apichatpong Weerasethakul\, sorti
+  en 2010. Il remporte la Palme d'or lors du festival de Cannes 2010.\n\nht
+ tps://fr.wikipedia.org/wiki/Oncle_Boonmee%2C_celui_qui_se_souvient_de_ses_
+ vies_ant%C3%A9rieures\nThème : Thème 04\n👍 https://github.com/cnbpf29
+ 5f8-dev/calendrier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2004%7C20
+ 270208-2%40calendrier-perso\n👎 https://github.com/cnbpf295f8-dev/calend
+ rier-perso/issues/new?title=vote%7Cdown%7CTh%C3%A8me%2004%7C20270208-2%40c
+ alendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/The_Medium_(film%2C_2021)
+URL:https://fr.wikipedia.org/wiki/Oncle_Boonmee%2C_celui_qui_se_souvient_de
+ _ses_vies_ant%C3%A9rieures
 END:VEVENT
 BEGIN:VEVENT
 UID:20270209-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
-SUMMARY:💡 Algorithme d'Euclide étendu
-DESCRIPTION:En mathématiques\, l'algorithme d'Euclide étendu est une vari
- ante de l'algorithme d'Euclide. À partir de deux entiers a et b\, il calc
- ule non seulement leur plus grand commun diviseur (PGCD)\, mais aussi un d
- e leurs couples de coefficients de Bézout\, c'est-à-dire deux entiers u 
- et v tels que au + bv = PGCD(a\, b). Quand a et b sont premiers entre eux\
- , u est alors l'inverse pour la multiplication de a modulo b (et v est de 
- la même façon l'inverse modulaire de b\, modulo a)\, ce qui est un cas p
- articulièrement utile.\n\nhttps://fr.wikipedia.org/wiki/Algorithme_d'Eucl
- ide_%C3%A9tendu\nThème : Surprise 08\n👍 https://github.com/cnbpf295f8-
- dev/calendrier-perso/issues/new?title=vote%7Cup%7CSurprise%2008%7C20270209
- -0%40calendrier-perso\n👎 https://github.com/cnbpf295f8-dev/calendrier-p
- erso/issues/new?title=vote%7Cdown%7CSurprise%2008%7C20270209-0%40calendrie
- r-perso
+SUMMARY:💡 Algorithme TCP
+DESCRIPTION:Il existe des algorithmes de TCP différents pour répondre à 
+ l'augmentation de la bande passante des liaisons : en effet les premiers 
+ algorithmes utilisés historiquement seraient incapables de faire monter l
+ e débit suffisamment rapidement pour saturer un lien réseau à 100 Mbit/
+ s\, débit typique des réseaux locaux dans les années 2000.\n\nhttps://f
+ r.wikipedia.org/wiki/Algorithme_TCP\nThème : Surprise 08\n👍 https://gi
+ thub.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cup%7CSurp
+ rise%2008%7C20270209-0%40calendrier-perso\n👎 https://github.com/cnbpf29
+ 5f8-dev/calendrier-perso/issues/new?title=vote%7Cdown%7CSurprise%2008%7C20
+ 270209-0%40calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Algorithme_d'Euclide_%C3%A9tendu
+URL:https://fr.wikipedia.org/wiki/Algorithme_TCP
 END:VEVENT
 BEGIN:VEVENT
 UID:20270209-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:📅 1944 · Alice Walker
@@ -1666,7 +1615,7 @@ URL:https://fr.wikipedia.org/wiki/Alice_Walker
 END:VEVENT
 BEGIN:VEVENT
 UID:20270209-2@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:💡 Paradigme (linguistique)
@@ -1683,7 +1632,7 @@ URL:https://fr.wikipedia.org/wiki/Paradigme_(linguistique)
 END:VEVENT
 BEGIN:VEVENT
 UID:20270210-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:📅 2003 · Conseil d'État (France)
@@ -1699,7 +1648,7 @@ URL:https://fr.wikipedia.org/wiki/Conseil_d'%C3%89tat_(France)
 END:VEVENT
 BEGIN:VEVENT
 UID:20270210-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:📅 1927 · Leontyne Price
@@ -1714,7 +1663,7 @@ URL:https://fr.wikipedia.org/wiki/Leontyne_Price
 END:VEVENT
 BEGIN:VEVENT
 UID:20270210-2@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:📅 1991 · Emma Roberts
@@ -1730,7 +1679,7 @@ URL:https://fr.wikipedia.org/wiki/Emma_Roberts
 END:VEVENT
 BEGIN:VEVENT
 UID:20270211-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:💡 Sur-mesure
@@ -1747,7 +1696,7 @@ URL:https://fr.wikipedia.org/wiki/Sur-mesure
 END:VEVENT
 BEGIN:VEVENT
 UID:20270212-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:📅 2025 · Richard Dindo
@@ -1762,7 +1711,7 @@ URL:https://fr.wikipedia.org/wiki/Richard_Dindo
 END:VEVENT
 BEGIN:VEVENT
 UID:20270213-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:📅 1960 · Sit-ins de Nashville
@@ -1778,25 +1727,24 @@ URL:https://fr.wikipedia.org/wiki/Sit-ins_de_Nashville
 END:VEVENT
 BEGIN:VEVENT
 UID:20270213-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-SUMMARY:💡 Incapacité totale de travail
-DESCRIPTION:En droit français\, une incapacité totale de travail ou une i
- ncapacité temporaire de travail est une période pendant laquelle une per
- sonne est médicalement inapte au travail ou à une quelconque activité\,
-  rémunérée ou non.…\n\nhttps://fr.wikipedia.org/wiki/Incapacit%C3%A9_
- totale_de_travail\nThème : Thème 08\n👍 https://github.com/cnbpf295f8-
- dev/calendrier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2008%7C202702
- 13-1%40calendrier-perso\n👎 https://github.com/cnbpf295f8-dev/calendrier
- -perso/issues/new?title=vote%7Cdown%7CTh%C3%A8me%2008%7C20270213-1%40calen
- drier-perso
+SUMMARY:💡 Ministère du Travail (France)
+DESCRIPTION:En France\, le ministère du Travail est chargé des thématiqu
+ es du travail\, des relations avec les partenaires sociaux et des thémati
+ ques sociales\, notamment de la politique générale d'action sociale.\n\n
+ https://fr.wikipedia.org/wiki/Minist%C3%A8re_du_Travail_(France)\nThème :
+  Thème 08\n👍 https://github.com/cnbpf295f8-dev/calendrier-perso/issues
+ /new?title=vote%7Cup%7CTh%C3%A8me%2008%7C20270213-1%40calendrier-perso\n
+ 👎 https://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=v
+ ote%7Cdown%7CTh%C3%A8me%2008%7C20270213-1%40calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Incapacit%C3%A9_totale_de_travail
+URL:https://fr.wikipedia.org/wiki/Minist%C3%A8re_du_Travail_(France)
 END:VEVENT
 BEGIN:VEVENT
 UID:20270214-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:📅 2018 · Président de la république d'Afrique du Sud
@@ -1813,24 +1761,23 @@ URL:https://fr.wikipedia.org/wiki/Pr%C3%A9sident_de_la_r%C3%A9publique_d'Af
 END:VEVENT
 BEGIN:VEVENT
 UID:20270214-1@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:💡 Biologie moléculaire
-DESCRIPTION:La biologie moléculaire est une discipline scientifique de la 
- vie au croisement de la génétique\, de la biochimie métabolique et de l
- a physique\, dont l'objet est la compréhension des mécanismes de fonctio
- nnement de la cel…\n\nhttps://fr.wikipedia.org/wiki/Biologie_mol%C3%A9cu
- laire\nThème : Thème 03\n👍 https://github.com/cnbpf295f8-dev/calendri
- er-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2003%7C20270214-1%40calen
- drier-perso\n👎 https://github.com/cnbpf295f8-dev/calendrier-perso/issue
- s/new?title=vote%7Cdown%7CTh%C3%A8me%2003%7C20270214-1%40calendrier-perso
+SUMMARY:💡 Anoxie (biologie)
+DESCRIPTION:Dans le domaine biologique\, l'anoxie est une diminution de la 
+ quantité de dioxygène disponible pour les tissus de l'organisme.\n\nhttp
+ s://fr.wikipedia.org/wiki/Anoxie_(biologie)\nThème : Thème 03\n👍 http
+ s://github.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cup%
+ 7CTh%C3%A8me%2003%7C20270214-1%40calendrier-perso\n👎 https://github.com
+ /cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cdown%7CTh%C3%A8me
+ %2003%7C20270214-1%40calendrier-perso
 TRANSP:TRANSPARENT
-URL:https://fr.wikipedia.org/wiki/Biologie_mol%C3%A9culaire
+URL:https://fr.wikipedia.org/wiki/Anoxie_(biologie)
 END:VEVENT
 BEGIN:VEVENT
 UID:20270215-0@calendrier-perso
-DTSTAMP:20270101T114222Z
+DTSTAMP:20270102T104356Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:💡 Convention collective de travail
@@ -1847,5 +1794,57 @@ DESCRIPTION:Une convention collective de travail (CCT) est\, selon les pays
  ote%7Cdown%7CTh%C3%A8me%2008%7C20270215-0%40calendrier-perso
 TRANSP:TRANSPARENT
 URL:https://fr.wikipedia.org/wiki/Convention_collective_de_travail
+END:VEVENT
+BEGIN:VEVENT
+UID:20270216-0@calendrier-perso
+DTSTAMP:20270102T104356Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:💡 Sénégal (fleuve)
+DESCRIPTION:Le Sénégal est un fleuve d'Afrique de l'Ouest au régime trop
+ ical\, de 1 750 kilomètres de longueur\, qui prend sa source en Guinée
+  à 750 mètres d'altitude. Il arrose le Mali\, puis la Mauritanie et le 
+ Sénégal\, tout en servant de frontière entre ces deux pays\, avant de s
+ e jeter dans l'océan Atlantique à Saint-Louis.\n\nhttps://fr.wikipedia.o
+ rg/wiki/S%C3%A9n%C3%A9gal_(fleuve)\nThème : Thème 02\n👍 https://githu
+ b.com/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cup%7CTh%C3%A
+ 8me%2002%7C20270216-0%40calendrier-perso\n👎 https://github.com/cnbpf295
+ f8-dev/calendrier-perso/issues/new?title=vote%7Cdown%7CTh%C3%A8me%2002%7C2
+ 0270216-0%40calendrier-perso
+TRANSP:TRANSPARENT
+URL:https://fr.wikipedia.org/wiki/S%C3%A9n%C3%A9gal_(fleuve)
+END:VEVENT
+BEGIN:VEVENT
+UID:20270216-1@calendrier-perso
+DTSTAMP:20270102T104356Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:📅 1953 · Afrique du Sud
+DESCRIPTION:Il y a 74 ans : promulgation de pouvoirs spéciaux en Afrique d
+ u Sud dans le cadre de la loi sur la sécurité publique.\n\nhttps://fr.wi
+ kipedia.org/wiki/Afrique_du_Sud\nThème : Thème 02\n👍 https://github.c
+ om/cnbpf295f8-dev/calendrier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me
+ %2002%7C20270216-1%40calendrier-perso\n👎 https://github.com/cnbpf295f8-
+ dev/calendrier-perso/issues/new?title=vote%7Cdown%7CTh%C3%A8me%2002%7C2027
+ 0216-1%40calendrier-perso
+TRANSP:TRANSPARENT
+URL:https://fr.wikipedia.org/wiki/Afrique_du_Sud
+END:VEVENT
+BEGIN:VEVENT
+UID:20270216-2@calendrier-perso
+DTSTAMP:20270102T104356Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:💡 Us (série télévisée)
+DESCRIPTION:Us est une série télévisée thaïlandaise du genre Girls' lo
+ ve mettant en vedette Thasorn Klinnium (Emi) et Pattraphus Borattasuwan (B
+ onnie).\n\nhttps://fr.wikipedia.org/wiki/Us_(s%C3%A9rie_t%C3%A9l%C3%A9vis%
+ C3%A9e)\nThème : Thème 04\n👍 https://github.com/cnbpf295f8-dev/calend
+ rier-perso/issues/new?title=vote%7Cup%7CTh%C3%A8me%2004%7C20270216-2%40cal
+ endrier-perso\n👎 https://github.com/cnbpf295f8-dev/calendrier-perso/iss
+ ues/new?title=vote%7Cdown%7CTh%C3%A8me%2004%7C20270216-2%40calendrier-pers
+ o
+TRANSP:TRANSPARENT
+URL:https://fr.wikipedia.org/wiki/Us_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e)
 END:VEVENT
 END:VCALENDAR
